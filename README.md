@@ -47,7 +47,15 @@ Estudio Ingeniería de Sistemas en la Universidad de Investigación y Desarrollo
 
 ## Proyectos
 
-> El código de estos proyectos no es público. Con gusto explico las decisiones de diseño en una entrevista.
+### 📦 Panel de inventario · [ver el código](https://github.com/unisebas/panel-inventario)
+
+Proyecto de demostración con datos inventados.
+
+- API en FastAPI y SQLAlchemy 2.0 sobre SQLite.
+- Panel en JavaScript sin librerías, con gráficos en SVG y tema oscuro y claro.
+- Las existencias no pueden quedar negativas, con pruebas en pytest.
+
+> El código de los siguientes proyectos no es público. Con gusto explico las decisiones de diseño en una entrevista.
 
 ### 🏢 ERP modular empresarial
 
